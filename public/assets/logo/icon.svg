@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="8" fill="#ffffff"/>
+  <!-- Stylized tooth icon in Elevate Dental brand colors -->
+  <path d="M32 8c-6 0-11 3-13.5 7.5C16 19.5 16 24 17.5 28c1.5 4 3 8 4.5 14 1 4 2 8 3.5 8s2.5-2 3.5-6c.5-2 1-4 1.5-6 .5 2 1 4 1.5 6 1 4 2 6 3.5 6s2.5-4 3.5-8c1.5-6 3-10 4.5-14 1.5-4 1.5-8.5-.5-12.5C45.5 11 40 8 34 8h-2z" fill="#1B3A54"/>
+  <!-- Decorative arc (from logo) -->
+  <path d="M16 14c4 4 10 6 16 6s12-2 16-6" stroke="#C5993E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
